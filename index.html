@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bella Hair – Cuidado que Transforma</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <span><i class="fas fa-truck"></i> FRETE GRÁTIS acima de R$199</span>
+    <span><i class="fas fa-tag"></i> 10% OFF na primeira compra &nbsp;|&nbsp; Cupom: <strong>PRIMEIRA10</strong></span>
+    <span><i class="fas fa-credit-card"></i> Parcele em até 6x sem juros</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-bella">BELLA</span>
+        <span class="logo-hair">HAIR</span>
+      </a>
+      <nav class="nav">
+        <a href="#" class="nav-link active">Início</a>
+        <a href="#produtos" class="nav-link">Produtos <i class="fas fa-chevron-down"></i></a>
+        <a href="#categorias" class="nav-link">Cabelos <i class="fas fa-chevron-down"></i></a>
+        <a href="#" class="nav-link">Marcas</a>
+        <a href="#" class="nav-link">Kits Promocionais</a>
+        <a href="#" class="nav-link">Ofertas</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" aria-label="Buscar"><i class="fas fa-search"></i></button>
+        <button class="icon-btn" aria-label="Conta"><i class="fas fa-user"></i></button>
+        <button class="icon-btn cart-btn" id="cartBtn" aria-label="Carrinho">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Meu Carrinho</h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <i class="fas fa-shopping-bag"></i>
+        <p>Seu carrinho está vazio</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span id="cartTotal">R$ 0,00</span>
+      </div>
+      <p class="cart-frete-info" id="cartFreteMsg"></p>
+      <button class="btn-checkout">Finalizar Compra <i class="fas fa-arrow-right"></i></button>
+      <button class="btn-continue" id="continueShopping">Continuar Comprando</button>
+    </div>
+  </aside>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Cuidado que Transforma</p>
+      <h1 class="hero-title">Realce a beleza<br>dos seus cabelos</h1>
+      <p class="hero-sub">Produtos de alta qualidade para todos os tipos de cabelo.<br>Nutrição, hidratação e brilho.</p>
+      <a href="#produtos" class="btn-hero">COMPRE AGORA <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-bottles">
+        <div class="bottle b1">
+          <div class="bottle-shape dark-tall">
+            <span class="b-brand">BELLA</span>
+            <span class="b-brand sub">HAIR</span>
+            <span class="b-name">SHAMPOO</span>
+            <span class="b-desc">Hidratação Intensa</span>
+            <span class="b-ml">300ml</span>
+          </div>
+        </div>
+        <div class="bottle b2">
+          <div class="bottle-shape cream-tall">
+            <span class="b-brand">BELLA</span>
+            <span class="b-brand sub">HAIR</span>
+            <span class="b-name">CONDICIONADOR</span>
+            <span class="b-desc">Nutrição Profunda</span>
+            <span class="b-ml">300ml</span>
+          </div>
+        </div>
+        <div class="bottle b3">
+          <div class="bottle-shape dark-short">
+            <span class="b-brand">BELLA</span>
+            <span class="b-name">MÁSCARA</span>
+            <span class="b-desc">Reconstrução e Força</span>
+            <span class="b-ml">250g</span>
+          </div>
+        </div>
+        <div class="bottle b4">
+          <div class="bottle-shape gold-slim">
+            <span class="b-brand">BELLA</span>
+            <span class="b-name">ÓLEO FINALIZADOR</span>
+            <span class="b-desc">Brilho & Maciez</span>
+            <span class="b-ml">60ml</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIAS -->
+  <section class="categorias" id="categorias">
+    <div class="container">
+      <div class="cat-grid">
+        <a href="#" class="cat-card">
+          <div class="cat-img" style="background:linear-gradient(135deg,#f5e6d3,#e8c9a0)">
+            <i class="fas fa-wind cat-icon"></i>
+          </div>
+          <div class="cat-info">
+            <strong>Cabelos Lisos</strong>
+            <span>Ver produtos →</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card">
+          <div class="cat-img" style="background:linear-gradient(135deg,#e8d5f0,#c9a0d4)">
+            <i class="fas fa-circle-notch cat-icon"></i>
+          </div>
+          <div class="cat-info">
+            <strong>Cabelos Cacheados</strong>
+            <span>Ver produtos →</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card">
+          <div class="cat-img" style="background:linear-gradient(135deg,#d5e8d0,#a0c4a0)">
+            <i class="fas fa-leaf cat-icon"></i>
+          </div>
+          <div class="cat-info">
+            <strong>Cabelos Crespos</strong>
+            <span>Ver produtos →</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card">
+          <div class="cat-img" style="background:linear-gradient(135deg,#f0e6c8,#d4b870)">
+            <i class="fas fa-star cat-icon"></i>
+          </div>
+          <div class="cat-info">
+            <strong>Cabelos Coloridos</strong>
+            <span>Ver produtos →</span>
+          </div>
+        </a>
+        <a href="#" class="cat-card">
+          <div class="cat-img" style="background:linear-gradient(135deg,#1a1a1a,#3a3a3a)">
+            <i class="fas fa-gift cat-icon" style="color:#c9a84c"></i>
+          </div>
+          <div class="cat-info">
+            <strong>Kits Promocionais</strong>
+            <span>Ver produtos →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIS VENDIDOS -->
+  <section class="produtos-section" id="produtos">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Mais Vendidos</h2>
+          <div class="title-line"></div>
+        </div>
+        <a href="#" class="ver-todos">Ver todos os produtos →</a>
+      </div>
+      <div class="produtos-grid" id="produtosGrid">
+        <!-- Produtos injetados via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section class="beneficios">
+    <div class="container">
+      <div class="beneficios-grid">
+        <div class="beneficio-card">
+          <i class="fas fa-truck"></i>
+          <div>
+            <strong>FRETE GRÁTIS</strong>
+            <p>Acima de R$199 para todo o Brasil</p>
+          </div>
+        </div>
+        <div class="beneficio-card">
+          <i class="fas fa-shield-alt"></i>
+          <div>
+            <strong>COMPRA SEGURA</strong>
+            <p>Seus dados protegidos</p>
+          </div>
+        </div>
+        <div class="beneficio-card">
+          <i class="fas fa-credit-card"></i>
+          <div>
+            <strong>PARCELE EM ATÉ 6X</strong>
+            <p>Sem juros no cartão</p>
+          </div>
+        </div>
+        <div class="beneficio-card">
+          <i class="fas fa-undo"></i>
+          <div>
+            <strong>TROCA GARANTIDA</strong>
+            <p>Até 7 dias após o recebimento</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVIDADES -->
+  <section class="produtos-section" id="novidades">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Novidades</h2>
+          <div class="title-line"></div>
+        </div>
+        <a href="#" class="ver-todos">Ver todas as novidades →</a>
+      </div>
+      <div class="produtos-grid" id="novidadesGrid"></div>
+    </div>
+  </section>
+
+  <!-- BANNER CTA -->
+  <section class="banner-cta">
+    <div class="container">
+      <div class="banner-inner">
+        <div class="banner-text">
+          <p class="banner-eyebrow">Oferta Especial</p>
+          <h2>Kit Completo de Hidratação</h2>
+          <p class="banner-desc">Shampoo + Condicionador + Máscara + Óleo. Tudo que seus cabelos precisam.</p>
+          <div class="banner-price">
+            <span class="price-old">R$ 289,90</span>
+            <span class="price-new">R$ 199,90</span>
+          </div>
+          <a href="#" class="btn-hero">APROVEITAR OFERTA <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="banner-bottles-mini">
+          <div class="mini-bottle dark" style="height:120px"></div>
+          <div class="mini-bottle cream" style="height:100px"></div>
+          <div class="mini-bottle gold" style="height:80px"></div>
+          <div class="mini-bottle dark2" style="height:60px"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-bella">BELLA</span>
+            <span class="logo-hair">HAIR</span>
+          </div>
+          <p>Produtos de alta qualidade para realçar a beleza dos seus cabelos.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Produtos</h4>
+          <a href="#">Shampoos</a>
+          <a href="#">Condicionadores</a>
+          <a href="#">Máscaras</a>
+          <a href="#">Óleos e Serums</a>
+          <a href="#">Kits</a>
+        </div>
+        <div class="footer-col">
+          <h4>Informações</h4>
+          <a href="#">Sobre nós</a>
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Trocas e Devoluções</a>
+          <a href="#">Rastrear Pedido</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <a href="#">contato@bellahair.com.br</a>
+          <a href="#">(11) 9 9999-9999</a>
+          <a href="#">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Bella Hair. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
